@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+airflow.db
+logs/
+*.log
+.env
+.envrc
+.airflow/
+env/
+venv/
